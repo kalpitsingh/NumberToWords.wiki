@@ -1,8 +1,8 @@
-`HI this is the code`using System;
+`using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
-using System.Threading.Tasks;
+using System.Threading.Tasks;`
 
 namespace NumToStr
 {
@@ -17,7 +17,6 @@ namespace NumToStr
         const long LAC = 100000;
         const long THOUSAND = 1000;
         const long HUNDRED = 100;
-
         static string[] Map1 = new[]
                 {
             "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Forteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen"
